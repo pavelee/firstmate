@@ -1,0 +1,48 @@
+== base flags=none kind=ship
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/ship-1.status' && { [ ! -e '<LAB>~/fleet-ledger' ] || '<LAB>/base/bin/fm-fleet-ledger.sh' appended '<LAB>~' '<LAB>~/ship-1.status' >/dev/null 2>&1 || true; } && { { [ "${FM_WATCH_FAST_WAKE:-}" = 1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } && '<LAB>/base/bin/fm-watch-doorbell.sh' '<LAB>~' '<LAB>~' >/dev/null 2>&1 || true; }
+== base flags=none kind=scout
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/scout-1.status' && { [ ! -e '<LAB>~/fleet-ledger' ] || '<LAB>/base/bin/fm-fleet-ledger.sh' appended '<LAB>~' '<LAB>~/scout-1.status' >/dev/null 2>&1 || true; } && { { [ "${FM_WATCH_FAST_WAKE:-}" = 1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } && '<LAB>/base/bin/fm-watch-doorbell.sh' '<LAB>~' '<LAB>~' >/dev/null 2>&1 || true; }
+== base flags=none kind=secondmate
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/secondmate-1.status' && { [ ! -e '<LAB>~/fleet-ledger' ] || '<LAB>/base/bin/fm-fleet-ledger.sh' appended '<LAB>~' '<LAB>~/secondmate-1.status' >/dev/null 2>&1 || true; } && { { [ "${FM_WATCH_FAST_WAKE:-}" = 1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } && '<LAB>/base/bin/fm-watch-doorbell.sh' '<LAB>~' '<LAB>~' >/dev/null 2>&1 || true; }
+== base flags=ledger kind=ship
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/ship-1.status' && { [ ! -e '<LAB>~/fleet-ledger' ] || '<LAB>/base/bin/fm-fleet-ledger.sh' appended '<LAB>~' '<LAB>~/ship-1.status' >/dev/null 2>&1 || true; } && { { [ "${FM_WATCH_FAST_WAKE:-}" = 1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } && '<LAB>/base/bin/fm-watch-doorbell.sh' '<LAB>~' '<LAB>~' >/dev/null 2>&1 || true; }
+== base flags=ledger kind=scout
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/scout-1.status' && { [ ! -e '<LAB>~/fleet-ledger' ] || '<LAB>/base/bin/fm-fleet-ledger.sh' appended '<LAB>~' '<LAB>~/scout-1.status' >/dev/null 2>&1 || true; } && { { [ "${FM_WATCH_FAST_WAKE:-}" = 1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } && '<LAB>/base/bin/fm-watch-doorbell.sh' '<LAB>~' '<LAB>~' >/dev/null 2>&1 || true; }
+== base flags=ledger kind=secondmate
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/secondmate-1.status' && { [ ! -e '<LAB>~/fleet-ledger' ] || '<LAB>/base/bin/fm-fleet-ledger.sh' appended '<LAB>~' '<LAB>~/secondmate-1.status' >/dev/null 2>&1 || true; } && { { [ "${FM_WATCH_FAST_WAKE:-}" = 1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } && '<LAB>/base/bin/fm-watch-doorbell.sh' '<LAB>~' '<LAB>~' >/dev/null 2>&1 || true; }
+== base flags=wake kind=ship
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/ship-1.status' && { [ ! -e '<LAB>~/fleet-ledger' ] || '<LAB>/base/bin/fm-fleet-ledger.sh' appended '<LAB>~' '<LAB>~/ship-1.status' >/dev/null 2>&1 || true; } && { { [ "${FM_WATCH_FAST_WAKE:-}" = 1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } && '<LAB>/base/bin/fm-watch-doorbell.sh' '<LAB>~' '<LAB>~' >/dev/null 2>&1 || true; }
+== base flags=wake kind=scout
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/scout-1.status' && { [ ! -e '<LAB>~/fleet-ledger' ] || '<LAB>/base/bin/fm-fleet-ledger.sh' appended '<LAB>~' '<LAB>~/scout-1.status' >/dev/null 2>&1 || true; } && { { [ "${FM_WATCH_FAST_WAKE:-}" = 1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } && '<LAB>/base/bin/fm-watch-doorbell.sh' '<LAB>~' '<LAB>~' >/dev/null 2>&1 || true; }
+== base flags=wake kind=secondmate
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/secondmate-1.status' && { [ ! -e '<LAB>~/fleet-ledger' ] || '<LAB>/base/bin/fm-fleet-ledger.sh' appended '<LAB>~' '<LAB>~/secondmate-1.status' >/dev/null 2>&1 || true; } && { { [ "${FM_WATCH_FAST_WAKE:-}" = 1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } && '<LAB>/base/bin/fm-watch-doorbell.sh' '<LAB>~' '<LAB>~' >/dev/null 2>&1 || true; }
+== base flags=both kind=ship
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/ship-1.status' && { [ ! -e '<LAB>~/fleet-ledger' ] || '<LAB>/base/bin/fm-fleet-ledger.sh' appended '<LAB>~' '<LAB>~/ship-1.status' >/dev/null 2>&1 || true; } && { { [ "${FM_WATCH_FAST_WAKE:-}" = 1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } && '<LAB>/base/bin/fm-watch-doorbell.sh' '<LAB>~' '<LAB>~' >/dev/null 2>&1 || true; }
+== base flags=both kind=scout
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/scout-1.status' && { [ ! -e '<LAB>~/fleet-ledger' ] || '<LAB>/base/bin/fm-fleet-ledger.sh' appended '<LAB>~' '<LAB>~/scout-1.status' >/dev/null 2>&1 || true; } && { { [ "${FM_WATCH_FAST_WAKE:-}" = 1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } && '<LAB>/base/bin/fm-watch-doorbell.sh' '<LAB>~' '<LAB>~' >/dev/null 2>&1 || true; }
+== base flags=both kind=secondmate
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/secondmate-1.status' && { [ ! -e '<LAB>~/fleet-ledger' ] || '<LAB>/base/bin/fm-fleet-ledger.sh' appended '<LAB>~' '<LAB>~/secondmate-1.status' >/dev/null 2>&1 || true; } && { { [ "${FM_WATCH_FAST_WAKE:-}" = 1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } && '<LAB>/base/bin/fm-watch-doorbell.sh' '<LAB>~' '<LAB>~' >/dev/null 2>&1 || true; }
+== head flags=none kind=ship
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/ship-1.status'
+== head flags=none kind=scout
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/scout-1.status'
+== head flags=none kind=secondmate
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/secondmate-1.status'
+== head flags=ledger kind=ship
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/ship-1.status' && { [ ! -e '<LAB>~/fleet-ledger' ] || '<ROOT>/bin/fm-fleet-ledger.sh' appended '<LAB>~' '<LAB>~/ship-1.status' >/dev/null 2>&1 || true; }
+== head flags=ledger kind=scout
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/scout-1.status' && { [ ! -e '<LAB>~/fleet-ledger' ] || '<ROOT>/bin/fm-fleet-ledger.sh' appended '<LAB>~' '<LAB>~/scout-1.status' >/dev/null 2>&1 || true; }
+== head flags=ledger kind=secondmate
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/secondmate-1.status' && { [ ! -e '<LAB>~/fleet-ledger' ] || '<ROOT>/bin/fm-fleet-ledger.sh' appended '<LAB>~' '<LAB>~/secondmate-1.status' >/dev/null 2>&1 || true; }
+== head flags=wake kind=ship
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/ship-1.status' && { { [ "${FM_WATCH_FAST_WAKE:-}" = 1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } && '<ROOT>/bin/fm-watch-doorbell.sh' '<LAB>~' '<LAB>~' >/dev/null 2>&1 || true; }
+== head flags=wake kind=scout
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/scout-1.status' && { { [ "${FM_WATCH_FAST_WAKE:-}" = 1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } && '<ROOT>/bin/fm-watch-doorbell.sh' '<LAB>~' '<LAB>~' >/dev/null 2>&1 || true; }
+== head flags=wake kind=secondmate
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/secondmate-1.status' && { { [ "${FM_WATCH_FAST_WAKE:-}" = 1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } && '<ROOT>/bin/fm-watch-doorbell.sh' '<LAB>~' '<LAB>~' >/dev/null 2>&1 || true; }
+== head flags=both kind=ship
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/ship-1.status' && { [ ! -e '<LAB>~/fleet-ledger' ] || '<ROOT>/bin/fm-fleet-ledger.sh' appended '<LAB>~' '<LAB>~/ship-1.status' >/dev/null 2>&1 || true; } && { { [ "${FM_WATCH_FAST_WAKE:-}" = 1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } && '<ROOT>/bin/fm-watch-doorbell.sh' '<LAB>~' '<LAB>~' >/dev/null 2>&1 || true; }
+== head flags=both kind=scout
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/scout-1.status' && { [ ! -e '<LAB>~/fleet-ledger' ] || '<ROOT>/bin/fm-fleet-ledger.sh' appended '<LAB>~' '<LAB>~/scout-1.status' >/dev/null 2>&1 || true; } && { { [ "${FM_WATCH_FAST_WAKE:-}" = 1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } && '<ROOT>/bin/fm-watch-doorbell.sh' '<LAB>~' '<LAB>~' >/dev/null 2>&1 || true; }
+== head flags=both kind=secondmate
+echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/secondmate-1.status' && { [ ! -e '<LAB>~/fleet-ledger' ] || '<ROOT>/bin/fm-fleet-ledger.sh' appended '<LAB>~' '<LAB>~/secondmate-1.status' >/dev/null 2>&1 || true; } && { { [ "${FM_WATCH_FAST_WAKE:-}" = 1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } && '<ROOT>/bin/fm-watch-doorbell.sh' '<LAB>~' '<LAB>~' >/dev/null 2>&1 || true; }

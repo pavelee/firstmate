@@ -1,0 +1,15 @@
+diff <LAB>/b/scout <LAB>/h/scout
+26c26
+<    `echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/scout-1.status' && { [ ! -e '<LAB>~/fleet-ledger' ] || 'ROOT/bin/fm-fleet-ledger.sh' appended '<LAB>~' '<LAB>~/scout-1.status' >/dev/null 2>&1 || true; } && { { [ "${FM_WATCH_FAST_WAKE:-}" = 1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } && 'ROOT/bin/fm-watch-doorbell.sh' '<LAB>~' '<LAB>~' >/dev/null 2>&1 || true; }`
+---
+>    `echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/scout-1.status'`
+diff <LAB>/b/secondmate <LAB>/h/secondmate
+50c50
+<    `echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/secondmate-1.status' && { [ ! -e '<LAB>~/fleet-ledger' ] || 'ROOT/bin/fm-fleet-ledger.sh' appended '<LAB>~' '<LAB>~/secondmate-1.status' >/dev/null 2>&1 || true; } && { { [ "${FM_WATCH_FAST_WAKE:-}" = 1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } && 'ROOT/bin/fm-watch-doorbell.sh' '<LAB>~' '<LAB>~' >/dev/null 2>&1 || true; }`
+---
+>    `echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/secondmate-1.status'`
+diff <LAB>/b/ship <LAB>/h/ship
+32c32
+<    `echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/ship-1.status' && { [ ! -e '<LAB>~/fleet-ledger' ] || 'ROOT/bin/fm-fleet-ledger.sh' appended '<LAB>~' '<LAB>~/ship-1.status' >/dev/null 2>&1 || true; } && { { [ "${FM_WATCH_FAST_WAKE:-}" = 1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } && 'ROOT/bin/fm-watch-doorbell.sh' '<LAB>~' '<LAB>~' >/dev/null 2>&1 || true; }`
+---
+>    `echo "{state} [at=<epoch>]: {one short line}" >> '<LAB>~/ship-1.status'`

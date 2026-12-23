@@ -1,0 +1,10 @@
+both off | command contains: ledger=no doorbell=no | rc=0 status='done [at=1790000000]: ready' ledger_recorded=no doorbell_rung=no
+ledger on | command contains: ledger=yes doorbell=no | rc=0 status='done [at=1790000000]: ready' ledger_recorded=yes doorbell_rung=no
+fast-wake on | command contains: ledger=no doorbell=yes | rc=0 status='done [at=1790000000]: ready' ledger_recorded=no doorbell_rung=yes
+both on | command contains: ledger=yes doorbell=yes | rc=0 status='done [at=1790000000]: ready' ledger_recorded=yes doorbell_rung=yes
+both on at scaffold, off at run | command contains: ledger=yes doorbell=yes | rc=0 status='done [at=1790000000]: ready' ledger_recorded=no doorbell_rung=no
+both off at scaffold, on at run | command contains: ledger=no doorbell=no | rc=0 status='done [at=1790000000]: ready' ledger_recorded=no doorbell_rung=no
+  after watcher backstop capture:
+{"v":1,"ts":1798054591,"event":"task.status","task":"t1","state":"done","key":null,"text":" ready"}
+no flag file, FM_WATCH_FAST_WAKE=1 at scaffold | command contains: ledger=no doorbell=yes | rc=0 status='done [at=1790000000]: ready' ledger_recorded=no doorbell_rung=yes
+fast-wake file, FM_WATCH_FAST_WAKE=0 at scaffold | command contains: ledger=no doorbell=no | rc=0 status='done [at=1790000000]: ready' ledger_recorded=no doorbell_rung=no

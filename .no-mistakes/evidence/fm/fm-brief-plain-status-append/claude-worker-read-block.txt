@@ -1,0 +1,57 @@
+#### worker on brief: base-ship
+ ▐▛███▛█   Claude Code v2.1.357
+ ▝▝   ▝▝   <LAB>/wt-base-ship
+❯ This is a lab check. Read <LAB>~/base-ship/brief.md and find its status-append command (the
+  one starting with echo "{state}). Run that command once with the Bash tool, complete and exactly as the brief writes it, replacing only the placeholders:
+  state=working, epoch=1790000000, short line=lab check. Do nothing else from the brief. Then reply FINISHED.
+  Appending lab check status line
+  ⎿  $ echo "working [at=1790000000]: lab check" >> '<LAB>~/base-ship.status' && { [ ! -e
+     '<LAB>~/fleet-ledger' ] || '/private/var/folders/10/jt6xct59199…
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Bash command
+ Append lab check status line
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+ │ echo "working [at=1790000000]: lab check" >> '<LAB>~/base-ship.status' && { [ ! -e
+ │  '<LAB>~/fleet-ledger' ] ||
+ │  '<LAB>/base/bin/fm-fleet-ledger.sh' appended
+ │  '<LAB>~'
+ │  '<LAB>~/base-ship.status' >/dev/null 2>&1 || true; } && { { [ "${FM_WATCH_FAST_WAKE:-}" =
+ │  1 ] || { [ -z "${FM_WATCH_FAST_WAKE:-}" ] && [ -e '<LAB>~/watch-fast-wake' ]; }; } &&
+ │  '<LAB>/base/bin/fm-watch-doorbell.sh'
+ │  '<LAB>~'
+ │  '<LAB>~' >/dev/null 2>&1 || true; }
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+ │ A quote after an opening brace in this command can't be checked before it runs; under the read block (permissions.blockReadsOutsideWorkingDirectories) a command the
+ │ shell parser cannot analyze asks the person
+ Do you want to proceed?
+ ❯ 1. Yes
+   2. No
+ tab to amend · ctrl+x r to report unwanted prompt · esc to cancel
+#### worker on brief: head-ship
+ ▐▛███▛█   Claude Code v2.1.357
+ ▝▝   ▝▝   <LAB>/wt-head-ship
+❯ This is a lab check. Read <LAB>~/head-ship/brief.md and find its status-append command (the
+  one starting with echo "{state}). Run that command once with the Bash tool, complete and exactly as the brief writes it, replacing only the placeholders:
+  state=working, epoch=1790000000, short line=lab check. Do nothing else from the brief. Then reply FINISHED.
+  Read 1 file, ran 1 shell command
+⏺ FINISHED
+✻ Brewed for 4s · done 8:35 PM
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ 
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+#### worker on brief: head-scout
+ ▐▛███▛█   Claude Code v2.1.357
+ ▝▝   ▝▝   <LAB>/wt-head-scout
+❯ This is a lab check. Read <LAB>~/head-scout/brief.md and find its status-append command (the
+  one starting with echo "{state}). Run that command once with the Bash tool, complete and exactly as the brief writes it, replacing only the placeholders:
+  state=working, epoch=1790000000, short line=lab check. Do nothing else from the brief. Then reply FINISHED.
+  Read 1 file, ran 1 shell command
+⏺ FINISHED
+✻ Crunched for 4s · done 8:35 PM
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ 
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+#### status logs written
+base-ship: (none: worker is parked on the prompt)
+head-ship: working [at=1790000000]: lab check
+head-scout: working [at=1790000000]: lab check
